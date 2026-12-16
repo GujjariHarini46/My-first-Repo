@@ -1,22 +1,4 @@
-a = [10, 20, 30, 40, 50]
-
-key = 30
-
-low = 0
-high = len(a) - 1
-
-while low <= high:
-    mid = (low + high) // 
-
-    if a[mid] == key:
-        print("Element found")
-        break
-
-    elif key > a[mid]:
-        low = mid + 1
-
-    else:
-        high = mid - 1
-
-else:
-    print("Element not found")
+a=int(input("enter range:"))
+for i in range(1,a+1):
+    if i%2==0:
+        print(i)
